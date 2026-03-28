@@ -1,0 +1,197 @@
+body {
+    background-color: #f8fafc;
+    color: #475569;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #0f172a;
+}
+
+h2, h3 {
+    color: #0f172a;
+}
+
+p {
+    color: #475569;
+}
+
+main {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+    color: #475569;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.05);
+}
+
+nav {
+    padding: 20px;
+    border-radius: 25px;
+    margin: 20px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    background-color: #2563eb;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+nav li {
+    margin: 0 auto;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 5px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #081c37;
+}
+
+ol, ul {
+    color: #475569;
+    list-style: none;
+    list-style-position: outside;
+    padding: 0;
+    align-items: center;
+}
+
+table {
+    color: #475569;
+    width: 100%;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+/* Ürünler */
+.urunler {
+    text-align: center;
+}
+
+.urun {
+    display: inline-block;
+    margin: 20px;
+    width: 220px;
+    text-align: center;
+}
+
+.urun img {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+.urun p {
+    margin-top: 10px;
+}
+
+/* Kalemler */
+.kalemler {
+    text-align: center;
+}
+
+.kalem {
+    display: inline-block;
+    margin: 20px;
+    width: 220px;
+    text-align: center;
+}
+
+.kalem img {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+.kalem p {
+    margin-top: 10px;
+}
+
+/* Defterler */
+.defterler {
+    text-align: center;
+}
+
+.defter {
+    display: inline-block;
+    margin: 20px;
+    width: 220px;
+    text-align: center;
+}
+
+.defter img {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+.defter p {
+    margin-top: 10px;
+}
+
+/* Cizim Aletleri */
+.cizim-aletleri {
+    text-align: center;
+}
+
+.alet {
+    display: inline-block;
+    margin: 20px;
+    width: 220px;
+    text-align: center;
+}
+
+.alet img {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+.alet p {
+    margin-top: 10px;
+}
+
+/* Hakkımızda */
+img {
+    display: block;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin: 0 auto;
+}
+
+/* İletişim */
+.iletisim-form {
+    border: 1px solid #a8c0e0;
+}
+
+.iletisim-tablo {
+    width: 50%;
+    margin: 0 auto;
+}
